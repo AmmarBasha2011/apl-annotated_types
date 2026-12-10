@@ -1,0 +1,20 @@
+{
+  "name": "annotated_types",
+  "package": "annotated-types",
+  "version": "1.0.0",
+  "title": "مكتبة annotated_types للغة APL",
+  "description": "مكتبة annotated_types للغة APL. كلمات عربية للغة APL تلف حزمة annotated_types.",
+  "entry": "annotated_types_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "annotated-types"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "annotated_types"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-annotated_types"
+}
